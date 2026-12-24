@@ -68,54 +68,6 @@
 延边卫视,https://live.ybtvyun.com/video/s10006-2f92b9e0b123/index.m3u8
 安多卫视,http://stream.qhbtv.com/adws/playlist.m3u8?_upt=563fa1181721744621
 香港卫视,http://zhibo.hkstv.tv/livestream/mutfysrq/playlist.m3u8
-北京卫视,http://223.110.241.204:6610/gitv/live1/G_BEIJING-CQ/G_BEIJING-CQ/
-安徽卫视,http://223.110.241.204:6610/gitv/live1/G_ANHUI-CQ/G_ANHUI-CQ/
-广东卫视,http://223.110.235.3/ott.js.chinamobile.com/PLTV/3/224/3221227476/index.m3u8
-黑龙江卫视,http://223.110.241.204:6610/gitv/live1/G_HEILONGJIANG-CQ/G_HEILONGJIANG-CQ/
-湖北卫视,http://223.110.241.204:6610/gitv/live1/G_HUBEI-CQ/G_HUBEI-CQ/
-湖南卫视,http://ott.js.chinamobile.com/PLTV/3/224/3221227735/index.m3u8
-江苏卫视,http://ott.js.chinamobile.com/PLTV/3/224/3221227668/index.m3u8
-辽宁卫视,http://223.110.241.204:6610/gitv/live1/G_LIAONING-CQ/G_LIAONING-CQ/
-山东卫视,http://223.110.241.204:6610/gitv/live1/G_SHANDONG-CQ/G_SHANDONG-CQ/
-东方卫视,http://223.110.241.204:6610/gitv/live1/G_DONGFANG-CQ/G_DONGFANG-CQ/
-东南卫视,http://ott.js.chinamobile.com/PLTV/3/224/3221227670/index.m3u8
-深圳卫视,http://223.110.241.204:6610/gitv/live1/G_SHENZHEN-CQ/G_SHENZHEN-CQ/
-天津卫视,http://223.110.241.204:6610/gitv/live1/G_TIANJIN-CQ/G_TIANJIN-CQ/
-浙江卫视,http://223.110.241.204:6610/gitv/live1/G_ZHEJIANG-CQ/G_ZHEJIANG-CQ/
-广西卫视,http://223.110.241.204:6610/gitv/live1/GXWS/GXWS/
-河南卫视,http://223.110.241.204:6610/gitv/live1/HENAN/HENAN/
-江西卫视,http://223.110.241.204:6610/gitv/live1/JXWS/JXWS/
-海南卫视,http://223.110.241.204:6610/gitv/live1/LYWS/LYWS/
-山西卫视,http://223.110.241.204:6610/gitv/live1/SXWS/SXWS/
-四川卫视,http://223.110.241.204:6610/gitv/live1/SCWS/SCWS/
-甘肃卫视,http://223.110.241.204:6610/gitv/live1/G_GANSU/G_GANSU/
-贵州卫视,http://223.110.241.204:6610/gitv/live1/G_GUIZHOU/G_GUIZHOU/
-河北卫视,http://223.110.241.204:6610/gitv/live1/G_HEBEI/G_HEBEI/
-吉林卫视,http://223.110.241.204:6610/gitv/live1/G_JILIN/G_JILIN/
-大湾区卫视,http://223.110.241.204:6610/gitv/live1/G_NANFANG/G_NANFANG/
-内蒙古卫视,http://223.110.241.204:6610/gitv/live1/G_NEIMENGGU/G_NEIMENGGU/
-宁夏卫视,http://223.110.241.204:6610/gitv/live1/G_NINGXIA/G_NINGXIA/
-青海卫视,http://223.110.241.204:6610/gitv/live1/G_QINGHAI/G_QINGHAI/
-厦门卫视,http://223.110.241.204:6610/gitv/live1/G_XIAMEN/G_XIAMEN/
-陕西卫视,http://223.110.241.204:6610/gitv/live1/G_SHANXI/G_SHANXI/
-新疆卫视,http://223.110.241.204:6610/gitv/live1/G_XINJIANG/G_XINJIANG/
-云南卫视,http://223.110.241.204:6610/gitv/live1/G_YUNNAN/G_YUNNAN/
-重庆卫视,http://223.110.241.204:6610/gitv/live1/G_CHONGQING/G_CHONGQING/
-农林卫视,http://223.110.241.204:6610/gitv/live1/G_NONGLIN/G_NONGLIN/
-三沙卫视,https://cntv.lat/tv?auth=202311030915&id=ssws
-兵团卫视,https://cntv.lat/tv?auth=202311030915&id=btws
-西藏卫视,https://cntv.lat/tv?auth=202311030915&id=xzws
-西藏藏语卫视,https://cntv.lat/tv?auth=202311030915&id=xzzyws
-内蒙古蒙语卫视,https://livestream-bt.nmtv.cn/nmtv/2315general.m3u8?txSecret=e2b255285dd119a92c8aa5cdf00f8b84&txTime=771EF880
-星空卫视,https://pi.0472.org/tv/startv.php?auth=202311030915
-澳亚卫视,https://pi.0472.org/tv/aoya.php?auth=202311030915
-莲花卫视,https://cntv.lat/tv/lhws.php
-人间卫视,http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u8
-安多卫视,http://111.40.196.28:443/PLTV/88888888/224/3221225666/1.m3u8
-延边卫视,http://39.134.24.162/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226220/index.m3u8
-卫视中文台,https://pull-f5-spe.ixigua.com/yeslivetv.com/728702601-711301277/index.m3u8?by=yeslivetv.com
-凤凰卫视资讯台,https://pull-f5-spe.ixigua.com/yeslivetv.com/844227634-868790463/index.m3u8?by=yeslivetv.com
-凤凰卫视中文台,https://pull-f5-spe.ixigua.com/yeslivetv.com/9c7163f5-294a-4079-9064-7bf964124b8b/index.m3u8?by=yeslivetv.com
 
 央视频道,#genre#
 CCTV-1 综合,http://jxcbn.ws-cdn.gitv.tv/hls/CCTV1HD/index.m3u8?gMac=unknown&livodToken=bb800ae03c2a2601e027d128dbd1b82006eadafaf3c87df367dfbc39b38e217c_1720507748_604800&fromCDN=ws
@@ -155,46 +107,7 @@ CGTN俄语,http://news.cgtn.com/resource/live/russian/cgtn-r.m3u8
 CGTN法语,https://news.cgtn.com/resource/live/french/cgtn-f.m3u8
 CGTN西语,https://news.cgtn.com/resource/live/espanol/cgtn-e.m3u8
 CGTN阿语,https://news.cgtn.com/resource/live/arabic/cgtn-a.m3u8
-CCTV-1 综合,http://223.110.236.8/ott.js.chinamobile.com/PLTV/3/224/3221228149/index.m3u8
-CCTV-2 财经,http://223.110.241.204:6610/gitv/live1/G_CCTV-2-CQ/G_CCTV-2-CQ
-CCTV-3 综艺,http://223.110.241.204:6610/gitv/live1/G_CCTV-3-CQ/G_CCTV-3-CQ
-CCTV-4 中文国际,http://223.110.241.204:6610/gitv/live1/G_CCTV-4-CQ/G_CCTV-4-CQ
-CCTV-5 体育,http://223.110.241.204:6610/gitv/live1/G_CCTV-5-CQ/G_CCTV-5-CQ
-CCTV-5+ 体育赛事,http://223.110.241.204:6610/gitv/live1/G_CCTV-5PLUS-CQ/G_CCTV-5PLUS-CQ
-CCTV-6 电影,http://223.110.241.204:6610/gitv/live1/G_CCTV-6-CQ/G_CCTV-6-CQ
-CCTV-7 国防军事,http://223.110.241.204:6610/gitv/live1/G_CCTV-7-CQ/G_CCTV-7-CQ
-CCTV-8 电视剧,http://223.110.241.204:6610/gitv/live1/G_CCTV-8-CQ/G_CCTV-8-CQ
-CCTV-9 记录,http://ott.js.chinamobile.com/PLTV/3/224/3221227659/index.m3u8
-CCTV-10 科教,http://223.110.241.204:6610/gitv/live1/G_CCTV-10-CQ/G_CCTV-10-CQ
-CCTV-11 戏曲,http://223.110.236.7/ott.js.chinamobile.com/PLTV/3/224/3221227720/index.m3u8
-CCTV-12 社会与法,http://ott.js.chinamobile.com/PLTV/3/224/3221227655/index.m3u8
-CCTV-13 新闻,http://223.110.241.204:6610/gitv/live1/G_CCTV-13-CQ/G_CCTV-13-CQ
-CCTV-14 少儿,http://223.110.235.10/ott.js.chinamobile.com/PLTV/3/224/3221227656/index.m3u8
-CCTV-15 音乐,http://223.110.235.10/ott.js.chinamobile.com/PLTV/3/224/3221227723/index.m3u8
-CCTV-17 农业农村,http://223.110.235.10/ott.js.chinamobile.com/PLTV/3/224/3221227726/index.m3u8
-CCTV·风云足球,http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226984/index.m3u8
-CCTV·高尔夫网球,http://223.110.236.24/ott.js.chinamobile.com/PLTV/3/224/3221228138/index.m3u8
-CCTV·女性时尚,http://ott.mobaibox.com/PLTV/4/224/3221227026/index.m3u8
-中央新影·老故事,http://223.110.241.204:6610/gitv/live1/G_LAOGUSHI/G_LAOGUSHI/
-中央新影·发现之旅,http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226235/index.m3u8
-央视台球,http://hls.live.cqccn.com/__cl/cg:live/__c/ystq/__op/default/__f/index.m3u8
-CCTV·女时尚,http://223.110.245.152/ott.js.chinamobile.com/PLTV/3/224/3221227026/index.m3u8
-CGTN纪录,http://223.110.243.167/ott.js.chinamobile.com/PLTV/3/224/3221227574/index.m3u8
-CGTN记录,https://livedoc.cgtn.com/500d/prog_index.m3u8
-CGTN俄语,https://liveru.cgtn.com/1000r/prog_index.m3u8
-CGTN法语,https://livefr.cgtn.com/1000f/prog_index.m3u8
-CGTN西语,https://livees.cgtn.com/1000e/prog_index.m3u8
-CGTN阿语,https://livear.cgtn.com/1000a/prog_index.m3u8
 
 4K超清,#genre#
 CCTV-4K 超高清,http://27.222.3.214/liveali-tp4k.cctv.cn/live/4K10M.stream/playlist.m3u8
-CCTV-8K 超高清,http://ott.mobaibox.com/PLTV/3/224/3221228165/index.m3u8
-CCTV-4K 超高清,http://ott.mobaibox.com/PLTV/3/224/3221228228/index.m3u8
-CCTV-16 奥林匹克 4K,http://223.110.235.9/ott.js.chinamobile.com/TVOD/3/224/3221228168/index.m3u8
-咪咕直播-1-4K,http://zteres.sn.chinamobile.com:6060/000000001000/3000000010000005180/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000005180&livemode=1&stbId=3
-咪咕直播-2-4K,http://zteres.sn.chinamobile.com:6060/000000001000/3000000010000015686/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000015686&livemode=1&stbId=3
-8K UHD 测试,http://ott.mobaibox.com/PLTV/3/224/3221228132/index.m3u8
-
-影视频道,#genre#
-CHC高清电影,http://hls.live.cqccn.com/__cl/cg:live/__c/chcgqdy/__op/default/__f/index.m3u8
 
